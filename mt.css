@@ -1,0 +1,40 @@
+
+body {
+font-family: Arial;
+background: rgb(29, 78, 239);
+margin: 30px;
+}  
+
+.box {
+background: white;
+padding: 25px;
+border-radius: 10px;
+display: flex;
+align-items: center;
+gap: 30px;
+margin: 40px auto;
+max-width: 750px;
+}
+
+img {
+width: 50%;
+height: 250px;
+object-fit: contain;
+}
+
+h2 {
+color: navy;
+}
+
+h3 {
+color: blue;
+font-size: 25px;
+}
+
+button {
+background: royalblue;
+color: white;
+padding: 10px;
+border: none;
+border-radius: 5px;
+}
